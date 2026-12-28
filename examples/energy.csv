@@ -1,0 +1,4 @@
+meter,timestamp,unit,note
+M1,2026-01-01T00:00:00Z,kWh,
+M1,2026-01-01T00:00:00Z,kWh,
+M1,2026-01-01T00:15:00Z,,touch input-command-ran
